@@ -1,8 +1,8 @@
-# Welcome to the php-starter-template wiki.  
-Current version: 3.0
+# Welcome to the Bread and Butter wiki.  
+Current version: 0.9.0 (beta)
 
 ## General description:  
-This starter template is a good place to start for building the type of sites I generally build. It simplifies the setup of a site by including the bare minimum I begin with. Namely it has a custom inclusion of bootstrap for a grid framework and a simple grunt build setup. It also includes snippets for reuseable elements I use in many sites, ie. menus.
+This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. Namely it has a custom inclusion of bootstrap for a grid framework and a simple grunt build setup. It also includes snippets for reuseable elements we use in many sites, ie. menus.
 
 ## Contents:
 
