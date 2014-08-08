@@ -26,7 +26,7 @@ This starter template is a good place to start for building the type of sites we
 NOTE: We have to force it as there is already a submodule declared in the .gitmodules file but as we download the starter template as a zip it is not registered to our newly created git repository for the new project.  
 `$ cd ../..`  
 `$ git submodule add --force https://github.com/twbs/bootstrap.git src/less/bootstrap`  
-1. Set your the site url in functions.php to point to your project folder - See [Other useful things to know](https://github.com/willmcl/php-starter-template/wiki/other-useful-things-to-know)
+1. Set your the site url in functions.php to point to your project folder - See [Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
 1. Commit the new project  
 `$ git add -A`  
 `$ git commit -m"Initial commit. Project set-up."`    
@@ -34,4 +34,4 @@ NOTE: We have to force it as there is already a submodule declared in the .gitmo
 `$ git remote set-url origin git://new.url.here`
 1. Push the project to this repository  
 `$ git push -u origin --all`
-1. Install grunt and the grunt dependencies - See [The grunt build setup](https://github.com/willmcl/php-starter-template/wiki/the-grunt-build-setup)
+1. Install grunt and the grunt dependencies - See [The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
