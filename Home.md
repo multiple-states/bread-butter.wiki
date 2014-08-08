@@ -6,12 +6,12 @@ This starter template is a good place to start for building the type of sites we
 
 ## Contents:
 
-[Styling and the grid](https://github.com/willmcl/php-starter-template/wiki/Styling-and-grid)  
-[Typography](https://github.com/willmcl/php-starter-template/wiki/typography)  
-[The grunt build setup](https://github.com/willmcl/php-starter-template/wiki/the-grunt-build-setup)  
-[Snippets](https://github.com/willmcl/php-starter-template/wiki/snippets)  
-[Modules](https://github.com/willmcl/php-starter-template/wiki/modules)  
-[Other useful things to know](https://github.com/willmcl/php-starter-template/wiki/other-useful-things-to-know)
+[Styling and the grid](https://github.com/willmcl/bread-butter/wiki/Styling-and-grid)  
+[Typography](https://github.com/willmcl/bread-butter/wiki/typography)  
+[The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)  
+[Snippets](https://github.com/willmcl/bread-butter/wiki/snippets)  
+[Modules](https://github.com/willmcl/bread-butter/wiki/modules)  
+[Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
 
 ## Install instructions for a new project from a zip folder
 
