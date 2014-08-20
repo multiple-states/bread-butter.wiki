@@ -8,6 +8,8 @@ This starter template is a good place to start for building the type of sites we
 * It utilises a module based workflow for site elements
 * It uses _Less_
 
+Make sure you read through this wiki before diving into the project especially if you have no experience with _Grunt_ or _Less_. But don't be afraid if you don't have that experience it is all dead easy after you read the docs. We promise.
+
 ## Contents:
 
 [Styling and the grid](https://github.com/willmcl/bread-butter/wiki/Styling-and-grid)  
