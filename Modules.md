@@ -2,7 +2,7 @@
 
 The concept with which we build our sites is that we create a module for every element of the site. These are put into the src > modules folder, compiled into the app folder by grunt and included in areas around the site using php:
 
-`<?php include ( 'modules/your_module.php' ) ?>`
+`<?php include ( SITE_ROOT . 'modules/your_module.php' ) ?>`
 
 This means we can include the module all over the place very easily. 
 
@@ -19,7 +19,7 @@ The code to include it in a template
 ```
 <?php 
   $moduleTitle = 'Something';
-  include ( 'modules/your_module.php' ); 
+  include ( SITE_ROOT . 'modules/your_module.php' ); 
 ?>
 ```
 
@@ -27,7 +27,7 @@ The extra benefit of this is that when you are converting a static site build to
 ```
 <?php 
   $moduleTitle = '<?php the_title() ?>'; //The wordpress post title
-  include ( 'modules/your_module.php' ); 
+  include ( SITE_ROOT . 'modules/your_module.php' ); 
 ?>
 ```
 
@@ -61,7 +61,7 @@ The code to include with the variables defined:
   $postImg = $site_url . 'images/dummy.jpg';
   $postContent = 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.';
   $postLink = $site_url;
-  include('modules/post-preview.php') 
+  include( SITE_ROOT . 'modules/post-preview.php') 
 ?>
 ```
 
@@ -75,7 +75,7 @@ Now if we wanted to switch to some Wordpress variables we would just update the 
   $postImg = '<? the_post_thumbnail( 'thumbnail' ) ?>';
   $postContent = '<?php the_content() ?>';
   $postLink = '<?php the_permalink() ?>';
-  include('modules/post-preview.php') 
+  include( SITE_ROOT . 'modules/post-preview.php') 
 ?>
 ```
 
