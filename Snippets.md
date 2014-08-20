@@ -17,11 +17,11 @@ The files for snippets are kept in _src > snippets_
 The snippet needs to be added to the _copy:snippets_ task in the gruntfile (starts on around line 7). There is a commented out list of all snippets so you can just remove the comments for the snippet you want to include and delete the rest.
 
 The markup for a snippet can then be included within your page templates. Here is a list of includes you can use for current snippets:  
-`<?php include( SITE_ROOT . 'modules/menu-d-float.php' ) ?>`  
-`<?php include( SITE_ROOT . 'modules/menu-d-sticky.php' ) ?>`  
+`<?php include ( SITE_ROOT . 'modules/menu-d-float.php' ) ?>`  
+`<?php include ( SITE_ROOT . 'modules/menu-d-sticky.php' ) ?>`  
 `<?php include ( SITE_ROOT . '/modules/menu-m-flyout.php' ); ?>`  
-`<?php include( SITE_ROOT . 'modules/holding-page-head.php' ) ?>`  
-`<?php include( SITE_ROOT . 'modules/google-map.php' ) ?>`  
+`<?php include ( SITE_ROOT . 'modules/holding-page-head.php' ) ?>`  
+`<?php include ( SITE_ROOT . 'modules/google-map.php' ) ?>`  
 
 ## Styles
 
