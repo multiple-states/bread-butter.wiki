@@ -1,15 +1,44 @@
-Uses grunt to compile the less files, minify the css and js and compile into the 'app' folder. The gruntfile.js has pretty decent comments.
+The structure of Bread and Butter depends heavily on _Grunt_. We use it to compile all of our various src files into the 'app' folder. 
 
-You will have to install Node.js, Node package manager and Grunt if you have not already.
+The best way to understand all of the tasks is to go through grunfile.js as it is very heavily commented and we don't want to repeat ourselves here. 
+
+## Installing grunt within your project folder
+
+You will have to install _Node.js_, _Node package manager_ and _Grunt_ on your machine if you have not already.
 
 Node - http://nodejs.org/  
 Node Package Manager - https://www.npmjs.org/  
 Grunt - http://gruntjs.com/
 
-You will have to install (using 'npm install packagename' in the command line) these dependencies within your project folder to begin using the the grunt commands:
+You then have to install the dependencies within your project folder. Do this by running the following two commands:
 
 `npm install grunt`  
-`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer`  
+`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean`  
 
-Use "grunt watch" when developing as this will automatically compile your less. There is a livereload option set in the watch task but you need to install an extension on your browser for it to work. 
+## Using grunt within your workflow
+
+### The path template
+
+On line 8 in gruntfile.js is where you can set the destination folder for your app. It is currently set as 'app'. You can change this to wherever you would like the application to be kept. We use it throughout the file as `<%= path %>`.
+
+### Grunt
+
+Run `grunt` on the command line to compile your src files into the app folder.
+
+### Grunt clean
+
+Run `grunt clean` on the command line to clean out your app folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the src folder but only you and the lord above know if that is the case.
+
+It is set using the path template.
+
+### Grunt watch
+
+Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your src folder.
+
+There is a livereload option set in the _grunt watch_ task but you need to install an extension on your browser for it to work. 
 Get them here: http://feedback.livereload.com/knowledgebase/articles/86242-how-do-i-install-and-use-the-browser-extensions-
+
+If you create a new file or delete an old one you will need to stop the _grunt watch_ task and run:  
+`grunt clean` and then  
+`grunt`
+
