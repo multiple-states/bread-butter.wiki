@@ -12,12 +12,13 @@ Make sure you read through this wiki before diving into the project especially i
 
 ## Contents:
 
-[Styling and the grid](https://github.com/willmcl/bread-butter/wiki/Styling-and-grid)  
-[Typography](https://github.com/willmcl/bread-butter/wiki/typography)  
-[The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)  
-[Snippets](https://github.com/willmcl/bread-butter/wiki/snippets)  
-[Modules](https://github.com/willmcl/bread-butter/wiki/modules)  
-[Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
+[Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow) 
+[Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)  
+[Typography](https://github.com/multiple-states/bread-butter/wiki/typography)  
+[The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
+[Snippets](https://github.com/multiple-states/bread-butter/wiki/snippets)  
+[Modules](https://github.com/multiple-states/bread-butter/wiki/modules)  
+[Other useful things to know](https://github.com/multiple-states/bread-butter/wiki/other-useful-things-to-know)
 
 ## Install instructions for a new project from a zip folder
 
