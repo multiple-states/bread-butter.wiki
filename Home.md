@@ -2,7 +2,11 @@
 Current version: 0.9.0 (beta)
 
 ## General description:  
-This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. Namely it has a custom inclusion of bootstrap for a grid framework and a simple grunt build setup. It also includes snippets for reuseable elements we use in many sites, ie. menus.
+This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
+* It uses a _Grunt_ driven build process
+* It uses the _Bootstrap_ grid system
+* It utilises a module based workflow for site elements
+* It uses _Less_
 
 ## Contents:
 
@@ -26,7 +30,7 @@ This starter template is a good place to start for building the type of sites we
 NOTE: We have to force it as there is already a submodule declared in the .gitmodules file but as we download the starter template as a zip it is not registered to our newly created git repository for the new project.  
 `$ cd ../..`  
 `$ git submodule add --force https://github.com/twbs/bootstrap.git src/less/bootstrap`  
-1. Set your the site url in functions.php to point to your project folder - See [Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
+1. Set your the site url and site root variable in functions.php to point to your project folder - See [Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
 1. Commit the new project  
 `$ git add -A`  
 `$ git commit -m"Initial commit. Project set-up."`    
