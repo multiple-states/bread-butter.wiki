@@ -19,7 +19,7 @@ The snippet needs to be added to the _copy:snippets_ task in the gruntfile (star
 The markup for a snippet can then be included within your page templates. Here is a list of includes you can use for current snippets:  
 `<?php include ( SITE_ROOT . 'modules/menu-d-float.php' ) ?>`  
 `<?php include ( SITE_ROOT . 'modules/menu-d-sticky.php' ) ?>`  
-`<?php include ( SITE_ROOT . '/modules/menu-m-flyout.php' ); ?>`  
+`<?php include ( SITE_ROOT . '/modules/menu-m-flyout.php' ) ?>`  
 `<?php include ( SITE_ROOT . 'modules/holding-page-head.php' ) ?>`  
 `<?php include ( SITE_ROOT . 'modules/google-map.php' ) ?>`  
 
