@@ -10,7 +10,7 @@ This starter template is a good place to start for building the type of sites we
 
 Make sure you read through this wiki before diving into the project especially if you have no experience with _Grunt_ or _Less_. But don't be afraid if you don't have that experience it is all dead easy after you read the wiki and do a little research on those technologies. We promise.
 
-As this project is built with php you need to use [MAMP](http://www.mamp.info/en/) to run it on your local machine. You also need to have some experience with git if you don't then have a read about it [here](http://git-scm.com/). Change your life that will.
+As this project is built with php you need to use _[MAMP](http://www.mamp.info/en/)_ to run it on your local machine. You also need to have some experience with _Git_ if you don't then have a read about it [here](http://git-scm.com/). Change your life that will.
 
 ## Contents:
 
