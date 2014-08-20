@@ -1,6 +1,16 @@
 # Welcome to the Bread and Butter wiki.  
 Current version: 0.9.0 (beta)
 
+## Contents:
+
+[Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow)  
+[Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)  
+[Typography](https://github.com/multiple-states/bread-butter/wiki/typography)  
+[The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
+[Snippets](https://github.com/multiple-states/bread-butter/wiki/snippets)  
+[Modules](https://github.com/multiple-states/bread-butter/wiki/modules)  
+[Other useful things to know](https://github.com/multiple-states/bread-butter/wiki/other-useful-things-to-know)
+
 ## General description:  
 This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
 * It uses a [Grunt](http://gruntjs.com/) driven build process
@@ -11,16 +21,6 @@ This starter template is a good place to start for building the type of sites we
 Make sure you read through this wiki before diving into the project especially if you have no experience with _Grunt_ or _Less_. But don't be afraid if you don't have that experience it is all dead easy after you read the wiki and do a little research on those technologies. We promise.
 
 As this project is built with php you need to use [MAMP](http://www.mamp.info/en/) to run it on your local machine. You also need to have some experience with [Git](http://git-scm.com/) if you don't then have a read about it on the link. Change your life that will.
-
-## Contents:
-
-[Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow)  
-[Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)  
-[Typography](https://github.com/multiple-states/bread-butter/wiki/typography)  
-[The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
-[Snippets](https://github.com/multiple-states/bread-butter/wiki/snippets)  
-[Modules](https://github.com/multiple-states/bread-butter/wiki/modules)  
-[Other useful things to know](https://github.com/multiple-states/bread-butter/wiki/other-useful-things-to-know)
 
 ## Install instructions for a new project from a zip folder
 
