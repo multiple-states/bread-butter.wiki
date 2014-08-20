@@ -9,7 +9,7 @@ Current version: 0.9.0 (beta)
 [The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
 [Snippets](https://github.com/multiple-states/bread-butter/wiki/snippets)  
 [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)  
-[Other useful things to know](https://github.com/multiple-states/bread-butter/wiki/other-useful-things-to-know)
+[Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
 
 ## General description:  
 This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
@@ -35,7 +35,7 @@ As this project is built with php you need to use [MAMP](http://www.mamp.info/en
 NOTE: We have to force it as there is already a submodule declared in the .gitmodules file but as we download the starter template as a zip it is not registered to our newly created git repository for the new project.  
 `$ cd ../..`  
 `$ git submodule add --force https://github.com/twbs/bootstrap.git src/less/bootstrap`  
-1. Set your the site url and site root variable in functions.php to point to your project folder - See [Other useful things to know](https://github.com/willmcl/bread-butter/wiki/other-useful-things-to-know)
+1. Set your the site url and site root variable in functions.php to point to your project folder - See [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
 1. Commit the new project  
 `$ git add -A`  
 `$ git commit -m"Initial commit. Project set-up."`    
