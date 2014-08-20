@@ -5,7 +5,7 @@ We have set the size of fonts using this mixin:
 ```
 .font-size(@sizeValue) {
   @remValue: @sizeValue;
-  @pxValue: (@sizeValue * 14);
+  @pxValue: (@sizeValue * 10);
   font-size: ~"@{pxValue}px";
   font-size: ~"@{remValue}rem";
 }
