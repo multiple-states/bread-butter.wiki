@@ -1,7 +1,13 @@
 ## local and remote urls
-Set your local and remote urls in functions.php based on your server IP. You can get you server IP but creating a test.php file with the following:
+So you can actually see something in your browser you will need to set your site url and site root variable within the includes > functions.php file. We have added them within php _if_ statements that rely on your ip address. This means you can set different ones for each collaborator on the project. Just add your ip address to one of the _if_ conditions and then set your site url and site root within that condition.  
 
-`<?php  $host = gethostname(); $ip = gethostbyname($host); echo  $ip; ?>`
+```
+if ( $ip == 'yourip' ) 
+  {
+    // Then they can set their site url variable
+    $site_url = "http://localhost/your-project-folder/app";
 
-## htaccess 
-Includes a rewrite rule in the .htaccess file that allows for clean urls.
+    define('SITE_ROOT', '/path-to-your-root-folder/app');
+  
+  } 
+```
