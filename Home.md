@@ -44,3 +44,7 @@ As this project is built with php you need to use [MAMP](http://www.mamp.info/en
 1. Push the project to this repository  
 `$ git push -u origin --all`
 1. Install grunt and the grunt dependencies - See [The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
+
+## Install instructions for a project from a clone
+
+details coming soon...
