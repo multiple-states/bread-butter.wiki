@@ -19,7 +19,7 @@ You then have to install the dependencies within your project folder. Do this by
 
 ### The path template
 
-On line 8 in gruntfile.js is where you can set the destination folder for your app. It is currently set as 'app'. You can change this to wherever you would like the application to be kept. We use it throughout the file as `<%= path %>`.
+On line 5 in gruntfile.js is where you can set the destination folder for your app, build and src folders. You can change this to wherever you would like the application to be kept. We use it throughout the file as `<%= config.app %>`, `<%= config.src %>` or `<%= config.dist %>`.
 
 ### Grunt
 
