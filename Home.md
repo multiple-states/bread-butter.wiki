@@ -8,8 +8,9 @@ Current version: 0.9.0 (beta)
 [Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)  
 [Typography](https://github.com/multiple-states/bread-butter/wiki/typography)  
 [The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
-[Snippets](https://github.com/multiple-states/bread-butter/wiki/snippets)  
-[Modules](https://github.com/multiple-states/bread-butter/wiki/modules)  
+[Extend](https://github.com/multiple-states/bread-butter/wiki/extend)  
+[Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
+[Snippits](https://github.com/multiple-states/bread-butter/wiki/snippits)   
 
 ## General description:  
 This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
