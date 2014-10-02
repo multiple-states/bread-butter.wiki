@@ -13,7 +13,7 @@ Grunt - http://gruntjs.com/
 You then have to install the dependencies within your project folder. Do this by running the following two commands:
 
 `npm install grunt`  
-`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem`  
+`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat`  
 
 ## Using grunt within your workflow
 

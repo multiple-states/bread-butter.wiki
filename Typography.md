@@ -8,7 +8,4 @@ We have written a task that makes it easy to put your fonts into your app folder
 
 ## Fontawesome
 
-[Fontawesome](http://fortawesome.github.io/Font-Awesome/) is already added to the project via this line in includes > header.php:  
-`<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">`
-
-Find out how to use this easy-peasy icon library [here](http://fortawesome.github.io/Font-Awesome/) or remove that line from the header if you hate icons being easy (or just don't want to use those ones).
+[Fontawesome](http://fortawesome.github.io/Font-Awesome/) has been removed in version 0.9.1 - its easy to add them back just add the CDN link to the header or install via _Bower_

@@ -7,14 +7,16 @@ Current version: 0.9.0 (beta)
 [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)  
 [Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)  
 [Typography](https://github.com/multiple-states/bread-butter/wiki/typography)  
+[Dependencies with Bower](https://github.com/multiple-states/bread-butter/wiki/dependencies-with-bower)
 [The grunt build setup](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)  
 [Extend](https://github.com/multiple-states/bread-butter/wiki/extend)  
 [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
-[Snippits](https://github.com/multiple-states/bread-butter/wiki/snippits)   
+[Snippits](https://github.com/multiple-states/bread-butter/wiki/snippits) 
 
 ## General description:  
 This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
 * It uses a [Grunt](http://gruntjs.com/) driven build process
+* It uses [Bower](http://bower.io/) to install dependencies 
 * It uses the [Bootstrap](http://getbootstrap.com/) grid system
 * It utilises a module based workflow for site elements
 * It uses [Less](http://lesscss.org/)
@@ -46,6 +48,34 @@ As this project is built with php you need to use [MAMP](http://www.mamp.info/en
 `$ git push -u origin --all`
 1. Install grunt and the grunt dependencies - See [The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
 
-## Install instructions for a project from a clone
+## Quick Install instructions for an existing project from GIT clone
 
-details coming soon...
+# Set Project Directory based on your IP
+
+Add your IP and project location to src/includes/functions.php
+
+# Install submodules
+
+`$ git submodule init`
+
+`$ git submodule update`
+
+# Install Bower
+
+`$ npm install -g bower`
+
+# Install packages 
+
+`$ bower install JQuery`
+`$ bower install Modernizer`
+
+# Install Grunt
+
+`npm install grunt`
+
+`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat`
+
+# Run grunt default task to get your project app setup
+
+`grunt`
+
