@@ -6,7 +6,7 @@ Current version: 0.9.1 (beta)
 1. [Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow)
   1. [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
   1. [Bower](https://github.com/multiple-states/bread-butter/wiki/bower)
-  1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)
+  1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/grunt)
   1. [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
   1. [Snippits - _DEPRECIATED_](https://github.com/multiple-states/bread-butter/wiki/snippits)
 1. [Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)
@@ -49,7 +49,7 @@ If you are are setting up a brand new project follow the steps below.
 1. Push the project to this repository  
 `$ git push -u origin --all`
 1. Install and setup bower - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
-1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
+1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
 
 ## Install instructions for an existing project
 
