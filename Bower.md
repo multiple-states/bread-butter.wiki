@@ -1,18 +1,37 @@
-We use Bower to install our dependencies.
+#Bower
 
-You can install whatever dependencies you would like. A list can be found [here](http://bower.io/search/)
+## What is bower 
+[Bower](http://bower.io/) works by fetching and installing packages from all over, taking care of hunting, finding, downloading, and saving the stuff you’re looking for. Bower keeps track of these packages in a file called bower.json. 
 
-For Bread and butter you needs to install these dependencies as a minimum:
+## How we use it
+We use it to include our javascript libraries, _jQuery_ and _Modernizer_. You can use it however you like but these are recommended for Bread and Butter.
 
-* Jquery
-* Modernizer
+We have a grunt task that concatinates the relevent .js files in these libaries to one file called vendor.js held within the src/js folder. We then minify this and place it in the app/js folder.
 
-So to do this make sure you have installed _Bower_:
+## Bower setup
+
+### First time ever steps
+
+You will have to install _Node.js_ and _Node package manager_ on your machine if you have not already.
+
+Node - http://nodejs.org/  
+Node Package Manager - https://www.npmjs.org/  
+
+Then make sure you have installed bower gloablly
 
 `$ npm install -g bower`
 
-and then install the dependencies: 
+### Project setup steps
 
-`$ bower install JQuery Modernizer`
+1. Initialise bower within your project folder  
+`$bower init`
+1. Answer all the questions that will be asked in the terminal. Bower will then create a bower.json file in you project folder.
+1. Install your packages. Lets start with _jQuery_ and _Modernizer_  
+`$ bower install jQuery --save-dev`  
+`$ bower install modernizer --save-dev`
 
-Simple!
+### Joining an already setup project
+
+1. Navigate to your project folder and run  
+`$ bower install`  
+This will install all the project dependencies

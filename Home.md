@@ -48,7 +48,8 @@ If you are are setting up a brand new project follow the steps below.
 `$ git remote set-url origin git://new.url.here`
 1. Push the project to this repository  
 `$ git push -u origin --all`
-1. Install grunt and the grunt dependencies - See [The grunt build setup](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
+1. Install and setup bower - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
+1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/the-grunt-build-setup)
 
 ## Install instructions for an existing project
 
@@ -62,15 +63,12 @@ If you are coming into a project that has already been setup and are wanting to 
 1. Install the submodules  
 `$ git submodule init`  
 `$ git submodule update`
-1. Install Bower  
-`$ npm install -g bower`
-1. Install the Bower packages  
-`$ bower install JQuery`  
-`$ bower install Modernizer`
+1. Install Bower dependencies 
+`$ bower install`
 1. Install Grunt  
 `$ npm install grunt`
 1. Install Grunt dependencies  
-`$ npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat`
+`$ npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-tasks`
 1. Run Grunt to setup your project  
 `$ grunt`
 1. If there are custom fonts then you will need to run the Grunt fontload task  
