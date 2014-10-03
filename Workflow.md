@@ -16,3 +16,12 @@ Ta da! Now we can effortlessly continue the other necessary steps to convert the
 So no matter what sort of site you are building follow the simple rule below:
 
 **Always work in the src folder. Never in the app folder.**
+
+# Technical workflow information
+
+1. [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
+1. [Bower](https://github.com/multiple-states/bread-butter/wiki/dependencies-with-bower)
+1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)
+1. [Extend](https://github.com/multiple-states/bread-butter/wiki/extend)
+1. [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
+1. [Snippits - _DEPRECIATED_](https://github.com/multiple-states/bread-butter/wiki/snippits)
