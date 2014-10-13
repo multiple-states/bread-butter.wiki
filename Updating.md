@@ -1,0 +1,39 @@
+#Updating
+
+This is currently a very laborious process but DO NOT FRET, we have identified this and it is top of the priority list for us in the next version. So you will never again have to go through so many irritating steps when updating the core Bread and Butter as you will this time. Dat's a promise!
+
+Follow these the steps to upgrade an existing project built with an older version Bread and Butter to the latest version ( v0.9.1 ).
+
+1. Run the grunt clean task  
+`$ grunt clean`
+1. Check your gruntfile to see what snippets you are using (Lines 38 to 48). Move the php files for those snippets from src>snippets to src>modules.
+1. Check the top of your modules.less file to see if you are including any snippet.less files. If you are then remove the include and copy and paste the actual less code from the snippet.less file into your modules.less file.
+1. Delete the src>snippets folder
+1. In style.less remove the include reference to the rem-units.less mixin(Around lines 46 to 50). 
+1. Go through your all of your less files and replace any of the mixins used in your code. Laborious we know. Sorry.
+1. Delete the src/less/mixins folder
+1. Remove any dependency libraries from your src/js folder. Note these down as we will add these later using Bower.
+1. In your src/includes/footer.php file remove the script links to these dependencies and any others that may be found there (jQuery and jQueryUI possibly). Note those down too. Modernizer may be in your header.php file.
+1. Insert the below where your other script includes were:  
+`<script type="text/javascript" src="<?php echo $site_url ?>/js/vendor.min.js"></script>`
+1. Note down your path template in your current gruntfile.js (Around line 8).
+1. Note down any project specific grunt setups. You will manually need to include these in the new gruntfile later.
+1. Pull down the zip folder containing Bread and Butter v0.9.1
+1. Replace the following files within your root folder:  
+gruntfile.js  
+.gitignore  
+package.json  
+1. Add back any project specific grunt setup if you noted any down in the previous step.
+1. Install Bower globally  
+`$ npm install -g bower`
+1. Install Bower within your project
+`$ bower init`
+1. Answer all the questions that will be asked in the terminal. Bower will then create a bower.json file in you project folder.
+1. Install your dependencies noted down previously. As a minimum you will need _jQuery_ and _Modernizer_:  
+`$ bower install jQuery --save-dev`  
+`$ bower install modernizer --save-dev`
+1. Update your readme file to reference the new version number of bread and butter where nessessary.
+1. Install new grunt dependencies
+`$ npm install --save-dev load-grunt-tasks grunt-bower-concat grunt-pixrem grunt-contrib-clean`
+1. Run grunt  
+`$ grunt`

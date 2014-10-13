@@ -17,7 +17,7 @@ You will have to install _Node.js_ and _Node package manager_ on your machine if
 Node - http://nodejs.org/  
 Node Package Manager - https://www.npmjs.org/  
 
-Then make sure you have installed bower gloablly
+Then make sure you have installed bower globally
 
 `$ npm install -g bower`
 
@@ -29,6 +29,8 @@ Then make sure you have installed bower gloablly
 1. Install your packages. Lets start with _jQuery_ and _Modernizer_  
 `$ bower install jQuery --save-dev`  
 `$ bower install modernizer --save-dev`
+1. Run grunt  
+`$ grunt`
 
 ### Joining an already setup project
 
