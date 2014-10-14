@@ -1,11 +1,9 @@
 # Snippits are now Deprecated as of version 0.9.1
 
----
-
 A snippets system has been started to include more common elements of code (like menus).  
 The files for snippets are kept in _src > snippets_  
 
-# Quick guide to adding a snippet
+## Quick guide to adding a snippet
 
 1. Uncomment the relevant snippet from the _copy:snippets_ task in the gruntfile
 1. Include the snippet within your markup. It will be complied once you run grunt to your app > modules folder
@@ -14,9 +12,9 @@ The files for snippets are kept in _src > snippets_
 1. If the snippet has a seperate _Javascript_ file uncomment the relevant file from the _uglify:snippets_ and _jshint_ tasks in gruntfile.js
 1. Run `grunt`
 
-# More detail on the snippet system
+## More detail on the snippet system
 
-## The markup
+### The markup
 
 The snippet needs to be added to the _copy:snippets_ task in the gruntfile (starts on around line 7). There is a commented out list of all snippets so you can just remove the comments for the snippet you want to include and delete the rest.
 
@@ -27,11 +25,11 @@ The markup for a snippet can then be included within your page templates. Here i
 `<?php include ( SITE_ROOT . '/modules/holding-page-head.php' ) ?>`  
 `<?php include ( SITE_ROOT . '/modules/google-map.php' ) ?>`  
 
-## Styles
+### Styles
 
 The less file for a snippet needs to be included in your modules.less file. There is a commented out list of all snippet imports in the top of that file so you can just remove the comments for the snippet you want to include and delete the rest.
 
-## Javascript/jQuery
+### Javascript/jQuery
 
 Snippets that require small bits of _Javascript_ or _jQuery_ have this included in their php file. You will need to move this from there into your src > custom.js file. 
 
@@ -40,7 +38,7 @@ Snippets that have more extended javascript have their own js file. There is a c
 Below is a list script references for js snippets that you can use in your markup:  
 `<script src="<?php echo $site_url ?>/js/google-map.min.js"></script>`  
 
-# A list of the snippets
+## A list of the snippets
 
 ### Float menu  
 
