@@ -1,4 +1,4 @@
-# Snippits are now Deprecated as of version 0.9.1
+# Snippits are now deprecated as of version 0.9.1
 
 A snippets system has been started to include more common elements of code (like menus).  
 The files for snippets are kept in _src > snippets_  
