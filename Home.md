@@ -11,6 +11,7 @@ Current version: 0.9.1 (beta)
   1. [Snippits - _DEPRECIATED_](https://github.com/multiple-states/bread-butter/wiki/snippits)
 1. [Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)
 1. [Typography](https://github.com/multiple-states/bread-butter/wiki/typography)
+1. [Updating](https://github.com/multiple-states/bread-butter/wiki/updating)
 
 ## General description:  
 This starter template is a good place to start for building the type of sites we generally build. It simplifies the setup of a site by including the bare minimum we begin with. 
