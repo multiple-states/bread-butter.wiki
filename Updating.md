@@ -2,7 +2,7 @@
 
 This is currently a very laborious process but DO NOT FRET, we have identified this and it is top of the priority list for us in the next version. So you will never again have to go through so many irritating steps when updating the core Bread and Butter as you will this time. Dat's a promise!
 
-Follow these the steps to upgrade an existing project built with an older version Bread and Butter to the latest version ( v0.9.1 ).
+##Updating from v0.9.0 to v0.9.1
 
 1. Run the grunt clean task  
 `$ grunt clean`
