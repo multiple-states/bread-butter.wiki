@@ -6,7 +6,7 @@ This is currently a very laborious process but DO NOT FRET, we have identified t
 
 1. Run the grunt clean task  
 `$ grunt clean`
-1. Check your gruntfile to see what snippets you are using (Lines 38 to 48). Move the php files for those snippets from src>snippets to src>modules.
+1. Check your gruntfile to see what snippets you are using (Lines 38 to 48). Move the php files for those snippets from src>snippets to src>modules. Move the js files for those snippets from src>snippets to src>js. Note the snippets with js files. You will need to add these to your uglify task later on.
 1. Check the top of your modules.less file to see if you are including any snippet.less files. If you are then remove the include and copy and paste the actual less code from the snippet.less file into your modules.less file.
 1. Delete the src>snippets folder
 1. In style.less remove the include reference to the rem-units.less mixin(Around lines 46 to 50). 
@@ -24,6 +24,7 @@ gruntfile.js
 .gitignore  
 package.json  
 1. Add back any project specific grunt setup if you noted any down in the previous step.
+1. Add any old snippets with js files (noted previously) to the new uglify grunt task.
 1. Install Bower globally  
 `$ npm install -g bower`
 1. Install Bower within your project
