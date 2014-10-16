@@ -38,3 +38,8 @@ package.json
 `$ npm install --save-dev load-grunt-tasks grunt-bower-concat grunt-pixrem grunt-contrib-clean`
 1. Run grunt  
 `$ grunt`
+1. If you have custom fonts run fontload task  
+`$ grunt fontload`
+1. Commit the update
+`$ git add -A`  
+`$ git commit -m"Update Bread and Butter from v0.9.0 to v0.9.1`
