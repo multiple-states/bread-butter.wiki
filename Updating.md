@@ -25,7 +25,7 @@ gruntfile.js
 package.json  
 1. Add back any project specific grunt setup if you noted any down in the previous step.
 1. Add any old snippets with js files (noted previously) to the new uglify grunt task.
-1. Install Bower globally  
+1. If you have not already then install Bower globally  
 `$ npm install -g bower`
 1. Install Bower within your project
 `$ bower init`
