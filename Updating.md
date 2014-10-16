@@ -42,4 +42,4 @@ package.json
 `$ grunt fontload`
 1. Commit the update  
 `$ git add -A`  
-`$ git commit -m"Update Bread and Butter from v0.9.0 to v0.9.1`
+`$ git commit -m"Update Bread and Butter from v0.9.0 to v0.9.1"`
