@@ -40,6 +40,10 @@ package.json
 `$ grunt`
 1. If you have custom fonts run fontload task  
 `$ grunt fontload`
+1. Remove the app folder from being tracked by git in order to match the new changes within the .gitignore file:  
+`$ git rm --cached -r app/`  
+1. Commit the removal:  
+`$ git commit -m"Stop git tracking the app folder to be inline with the Bread and Butter v0.9.1 workflow."`
 1. Commit the update  
 `$ git add -A`  
 `$ git commit -m"Update Bread and Butter from v0.9.0 to v0.9.1"`
