@@ -24,10 +24,10 @@ Then make sure you have installed bower globally
 ### Project setup steps
 
 1. Initialise bower within your project folder  
-`$bower init`
+`$ bower init`
 1. Answer all the questions that will be asked in the terminal. Bower will then create a bower.json file in you project folder.
 1. Install your packages. Lets start with _jQuery_ and _Modernizer_  
-`$ bower install jQuery --save-dev`  
+`$ bower install jquery --save-dev`  
 `$ bower install modernizer --save-dev`
 1. Run grunt  
 `$ grunt`
