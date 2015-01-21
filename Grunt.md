@@ -1,43 +1,75 @@
-The structure of Bread and Butter depends heavily on _Grunt_. We use it to compile all of our various src files into the 'app' folder. 
+# Overview
 
-The best way to understand all of the tasks is to go through grunfile.js as it is very heavily commented and we don't want to repeat ourselves here. 
+The structure of Bread and Butter depends heavily on _Grunt_. We use it to compile all of our various source files into the _app_ folder. This forms the basis of our development workflow documented in the [Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow) section of this wiki.  
 
-## Installing grunt within your project folder
+We use a plugin called load-grunt-config to organise our _Grunt_ tasks. It allows all the tasks to be called in separate files. We have chosen to use this to assist with scalability and maintainability of our projects.  
 
-You will have to install _Node.js_, _Node package manager_ and _Grunt_ on your machine if you have not already.
+Learn about load-grunt-config here: [https://github.com/firstandthird/load-grunt-config](https://github.com/firstandthird/load-grunt-config)  
+
+## Installing Grunt within your project folder
+
+You will have to install _Node.js_, _Node package manager_ and _Grunt_ on your machine if you have not already.  
 
 Node - http://nodejs.org/  
 Node Package Manager - https://www.npmjs.org/  
-Grunt - http://gruntjs.com/
+Grunt - http://gruntjs.com/  
 
-You then have to install the dependencies within your project folder. Do this by running the following two commands:
+You then have to install the dependencies within your project folder. Do this by running the following two commands:  
 
 `npm install grunt`  
 `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-tasks`  
 
-## Using grunt within your workflow
+## Using Grunt within your workflow  
 
-### The path template
+### The path template  
 
-On line 5 in gruntfile.js is where you can set the destination folder for your app, build and src folders. You can change this to wherever you would like the application to be kept. We use it throughout the file as `<%= config.app %>`, `<%= config.src %>` or `<%= config.dist %>`.
+We set the source and the destination folder for your _app_ on line 12 in gruntfile.js. By default we use two folders, _src_ and _app_. You can change this to whatever suits. We use these paths throughout the _Grunt_ tasks by calling `<%= config.app %>` or`<%= config.src %>`.  
 
-### Grunt
+### Grunt  
 
-Run `grunt` on the command line to compile your src files into the app folder.
+Run `grunt` on the command line to run all the default _Grunt_ tasks.  
 
-### Grunt clean
+### Grunt clean  
 
-Run `grunt clean` on the command line to clean out your app folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the src folder but only you and the lord above know if that is the case.
+Run `grunt clean` on the command line to clean out your _app_ folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the _src_ folder but only you and the lord above know if that is the case.  
 
-It is set using the path template.
+### Grunt watch  
 
-### Grunt watch
+Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your _src_ folder.  
 
-Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your src folder.
-
-There is a livereload option set in the _grunt watch_ task but you need to install an extension on your browser for it to work. 
-Get them here: http://feedback.livereload.com/knowledgebase/articles/86242-how-do-i-install-and-use-the-browser-extensions-
+There is a livereload option set in the _grunt watch_ task but you need to install an extension on your browser for it to work.  
+Get them here: http://feedback.livereload.com/knowledgebase/articles/86242-how-do-i-install-and-use-the-browser-extensions-  
 
 If you create a new file or delete an old one you will need to stop the _grunt watch_ task and run:  
 `grunt clean` and then  
-`grunt`
+`grunt`  
+
+## List of the tasks  
+For more information go through gruntfile.js as it is very heavily commented.  
+
+### clean  
+Cleans out your _app_ folder. Be careful with this one.  
+
+### copy  
+This copies all the source files to the _app_ folder.  
+
+### less  
+This compiles the less files to one css file in the _src_ folder.  
+
+### autoprefixer  
+Adds prefixes for various browsers into the css file created by the _less_ task and saves it to the _app_ folder.  
+
+### cssmin  
+This minifies the css file created by the _autoprefixer_ task into the _app_ folder with a .min.css extension. It also minifies and saves to the _app_ folder any fontface stylesheets in the source font folder.  
+
+### pixrem  
+Adds pixel fallbacks for our use of rem units to the style.min.css file created by the _cssmin_ task.  
+
+### bower_concat  
+This grabs all the listed bower dependencies and adds them to one vendor.js file.  
+
+### jshint  
+Watches the source custom.js file and gives hints on your javascript code.  
+
+### uglify  
+Minifies our source javascript files and saves them to the _app_ folder.  
