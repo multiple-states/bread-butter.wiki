@@ -1,6 +1,23 @@
 #Updating
 
-This is currently a very laborious process but DO NOT FRET, we have identified this and it is top of the priority list for us in the next version. So you will never again have to go through so many irritating steps when updating the core Bread and Butter as you will this time. Dat's a promise!
+This is currently a very laborious process but DO NOT FRET, we have identified this and it is top of the priority list for us. So you will never again have to go through so many irritating steps when updating the core Bread and Butter as you will this time. Dat's a promise!
+
+##Updating from v0.9.1 to v0.10.0
+
+1. Run the grunt clean task in your current project  
+`grunt clean`
+1. Pull down the zip folder containing Bread and Butter v0.10.0
+1. Note down any project specific grunt setups. You will manually need to include these in the new gruntfile later.
+1. Replace these files:  
+gruntfile.js  
+pages/.htaccess
+1. Add this folder and all it's files:  
+grunt/
+1. Add back any project specific grunt setups if you noted any down in the previous step. They will now go within the separate grunt tasks in the new grunt folder.
+1. Install load-grunt-config to your project folder:
+`npm install load-grunt-config`
+1. Run grunt:  
+`grunt`
 
 ##Updating from v0.9.0 to v0.9.1
 
