@@ -17,7 +17,7 @@ Grunt - http://gruntjs.com/
 You then have to install the dependencies within your project folder. Do this by running the following two commands:  
 
 `npm install grunt`  
-`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config`  
+`npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config grunt-newer`  
 
 ## Using Grunt within your workflow  
 
@@ -36,6 +36,8 @@ Run `grunt clean` on the command line to clean out your _app_ folder. Be careful
 ### Grunt watch  
 
 Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your _src_ folder.  
+
+We have installed [grunt-newer](https://github.com/tschaub/grunt-newer) so the watch task will only compile the file that has just been changed.  
 
 There is a livereload option set in the _grunt watch_ task but you need to install an extension on your browser for it to work.  
 Get them here: http://feedback.livereload.com/knowledgebase/articles/86242-how-do-i-install-and-use-the-browser-extensions-  
