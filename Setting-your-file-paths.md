@@ -6,20 +6,3 @@ We have added them within php _if_ statements that rely on your ip address. This
 Add your ip address to one of the _if_ conditions and then set your site url and site root within that condition.  
 
 If you don't know your ip address then navigate to http://localhost/your-project-file/test.php and the browser will reveal all!
-
-```
-if ( $ip == 'yourip' ) 
-  {
-
-    $site_url = "http://localhost/your-project-folder/app";
-
-    define('SITE_ROOT', '/path-to-your-root-folder/app');
-  
-  } else {
-
-    $site_url = "http://staging-url/app";
-
-    define('SITE_ROOT', '/path-to-staging-root-folder/app');
-
-  }
-```
