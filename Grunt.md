@@ -26,16 +26,16 @@ You then have to install the dependencies within your project folder. Do this by
 We set the source and the destination folder for your _app_ on line 12 in gruntfile.js. By default we use two folders, _src_ and _app_. You can change this to whatever suits. We use these paths throughout the _Grunt_ tasks by calling `<%= config.app %>` or`<%= config.src %>`.  
 
 ### Grunt  
+Run `grunt` on the command line to run all the development _Grunt_ tasks. This will not minify css or js. 
 
-Run `grunt` on the command line to run all the default _Grunt_ tasks.  
+### Grunt production
+Run `grunt production` on the command line to run all the production _Grunt_ tasks. This will clean out your app folder and minify your css and js. 
 
 ### Grunt clean  
-
 Run `grunt clean` on the command line to clean out your _app_ folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the _src_ folder but only you and the lord above know if that is the case.  
 
 ### Grunt watch  
-
-Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your _src_ folder.  
+Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your _src_ folder. It will not minify css or js.   
 
 We have installed [grunt-newer](https://github.com/tschaub/grunt-newer) so the watch task will only compile the file that has just been changed.  
 
