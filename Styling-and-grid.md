@@ -3,7 +3,7 @@ We use _Less_ for styling and compile it using _Grunt_. _Less_ is a preprocessin
 
 In order to write our css using less we need to be compile it on the fly. For this we use _Grunt_. Read about Grunt and the tasks we have written in the Grunt section of the wiki [here](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup).  
 
-We have followed the SMACCS methodology for styling. It is documented here: [smacss.com](http://smacss.com/). To that end our less/css is split into five separate files: style.less, layout.less, module.less, state.less, theme.less. Style.less has the base styles within it and includes all the other files after the base styles are set. Therefore style.less is the only file that _Grunt_ has to compile and minify.  
+We have followed the SMACCS methodology for styling. It is documented here: [smacss.com](http://smacss.com/). To that end our less/css is split into five separate files: style.less, layout.less, module.less, state.less, theme.less. Style.less has the base styles within it, however they are mostly blank. You can fill these in on a per project basis. The style.less file includes all the other files after the base styles are set. Therefore style.less is the only file that _Grunt_ has to compile and minify.  
 
 ##Bootstrap
 We have used bootstrap for the grid: [getbootstrap.com](http://getbootstrap.com/)  
@@ -31,4 +31,4 @@ To ensure you have no conflicts with elements on your site we have a single page
 
 Each module should be created as a separate file in the src > modules directory and included with PHP on the pattern.php page.
 
-`<?php include( SITE_ROOT . 'modules/module.php' ) ?>`
+`<?php include( 'modules/module.php' ) ?>`
