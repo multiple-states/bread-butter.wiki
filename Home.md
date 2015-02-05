@@ -54,5 +54,4 @@ If you are coming into a project that has already been setup and are wanting to 
 1. Install Bower dependencies 
 `$ bower install`
 1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
-`$ grunt`
 
