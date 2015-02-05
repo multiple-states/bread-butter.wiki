@@ -1,5 +1,5 @@
 # Welcome to the Bread and Butter wiki.  
-Current version: 0.10.0 (beta)
+Current version: 0.11.0 (beta)
 
 ## Contents:
 
