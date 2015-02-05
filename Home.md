@@ -65,12 +65,5 @@ If you are coming into a project that has already been setup and are wanting to 
 `$ git submodule update`
 1. Install Bower dependencies 
 `$ bower install`
-1. Install Grunt  
-`$ npm install grunt`
-1. Install Grunt dependencies  
-`$ npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-tasks`
-1. Run Grunt to setup your project  
-`$ grunt`
-1. If there are custom fonts then you will need to run the Grunt fontload task  
-`$ grunt fontload`
+1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
 
