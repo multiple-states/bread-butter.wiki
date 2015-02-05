@@ -1,6 +1,23 @@
 #Updating
 
-This is currently a very laborious process but DO NOT FRET, we have identified this and it is top of the priority list for us. So you will never again have to go through so many irritating steps when updating the core Bread and Butter as you will this time. Dat's a promise!
+##Updating from v0.10.1 to v0.11.0
+
+This update involves removing bootstrap from Bread and Butter so if you are doing this on an existing project it is likely to be a large task in your project roadmap. Hence it is not useful to document this here. 
+
+##Updating from v0.10.0 to v0.10.1
+
+1. Run the grunt clean task in your current project  
+`grunt clean`
+1. Pull down the zip folder containing Bread and Butter v0.10.1
+1. Merge these files with your current equivalents:  
+pages/.htaccess
+grunt/bower_concat.js
+grunt/watch.js
+includes/functions.php
+1. Install grunt-newer to your project folder:
+`npm install grunt-newer --save-dev`
+1. Run grunt:  
+`grunt`
 
 ##Updating from v0.9.1 to v0.10.0
 

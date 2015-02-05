@@ -8,7 +8,7 @@ Current version: 0.10.0 (beta)
   1. [Bower](https://github.com/multiple-states/bread-butter/wiki/bower)
   1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/grunt)
   1. [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
-1. [Styling and the grid](https://github.com/multiple-states/bread-butter/wiki/Styling-and-grid)
+1. [Styling](https://github.com/multiple-states/bread-butter/wiki/Styling)
 1. [Typography](https://github.com/multiple-states/bread-butter/wiki/typography)
 1. [Updating](https://github.com/multiple-states/bread-butter/wiki/updating)
 
@@ -17,7 +17,6 @@ This starter template is a good place to start for building the type of sites we
 
 * It uses the task automator [Grunt](http://gruntjs.com/) for an easy build setup
 * It uses the package manager [Bower](http://bower.io/) to install dependencies like jquery and modernizer 
-* It uses the [Bootstrap](http://getbootstrap.com/) framework for a mobile first responsive grid system
 * It is designed to be used with a [module based workflow](https://github.com/multiple-states/bread-butter/wiki/workflow) for all your website elements
 * It uses the css pre-processor [Less](http://lesscss.org/) for more powerful styling
 
@@ -32,14 +31,6 @@ If you are are setting up a brand new project follow the steps below.
 1. Download the source as a zip from the project page and copy the contents into you project folder
 1. Open Terminal and initialize git for your new project  
 `$ git init`
-1. Navigate to src > less  
-`$ cd src/less`
-1. Remove the existing bootstrap folder  
-`$ rmdir bootstrap`
-1. Force add the bootstrap submodule from the top level of the working tree (site root).  
-**NOTE:** We have to force it as there is already a submodule declared in the .gitmodules file but as we download the starter template as a zip it is not registered to our newly created git repository for the new project.  
-`$ cd ../..`  
-`$ git submodule add --force https://github.com/twbs/bootstrap.git src/less/bootstrap`  
 1. Set your the site url variable in functions.php to point to your project folder - See [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
 1. Commit the new project  
 `$ git add -A`  
@@ -60,9 +51,6 @@ If you are coming into a project that has already been setup and are wanting to 
 1. Navigate to the new project folder  
 `$ cd path_to_the_newly_cloned_project_folder`
 1. Add your IP and project location to src/includes/functions.php
-1. Install the submodules  
-`$ git submodule init`  
-`$ git submodule update`
 1. Install Bower dependencies 
 `$ bower install`
 1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
