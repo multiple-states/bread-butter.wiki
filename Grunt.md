@@ -66,13 +66,13 @@ This copies all the source files to the _app_ folder.
 This compiles the less files to one css file in the _src_ folder.  
 
 ### autoprefixer  
-Adds prefixes for various browsers into the css file created by the _less_ task and saves it to the _app_ folder.  
+Adds prefixes for various browsers into the css file created by the _less_ task and saves it to either the _src_ folder.  
 
 ### cssmin  
-This minifies the css file created by the _autoprefixer_ task into the _app_ folder with a .min.css extension. It also minifies and saves to the _app_ folder any fontface stylesheets in the source font folder.  
+This minifies the css file created by the _autoprefixer_ task into the _app_ folder. It also minifies and saves to the _app_ folder any fontface stylesheets in the source font folder.  
 
 ### pixrem  
-Adds pixel fallbacks for our use of rem units to the style.min.css file created by the _cssmin_ task.  
+Adds pixel fallbacks for our use of rem units to the style.css file created by either the _cssmin:production_ task or the _autoprefixer_.  
 
 ### bower_concat  
 This grabs all the listed bower dependencies and adds them to one vendor.js file.  
