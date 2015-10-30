@@ -85,9 +85,10 @@ Now if we wanted to switch to some Wordpress variables we would just update the 
 
 Voila!
 
-# The Multiple States component library
 
-Multiple States has an ever expanding library of components already built and tested. These components include things like menus, custom google maps and slideshows. Feel free to use these as you wish. We store them as gists on github and a current list is below. 
+##The Multiple States component library is no longer maintained.
+
+Multiple States has a library of components already built and tested. These components include things like menus, custom google maps and slideshows. Feel free to use these as you wish. We store them as gists on github and a current list is below. 
 
 Follow the instructions on each individual component and please get in contact if you are having any issues with any of them on info@multiplestates.co.uk.
 
