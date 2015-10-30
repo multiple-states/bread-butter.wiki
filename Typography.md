@@ -1,6 +1,6 @@
 ## The type scale
 
-In order to maintain consistency across our typography we have employed a type scale method of sizing our type elements. These can all be found in the src/less/style.less file.
+In order to maintain consistency across our typography we have employed a type scale method of sizing our type elements. These can all be found in the src/less/style.less file. More about type scales can be found here: [type-scale.com](http://type-scale.com/)
 
 On line 42 we set a @font-scale variable. Then we set the sizes of all of our type elements by multiplying 1rem by that value.
 
