@@ -1,5 +1,7 @@
 ## The grunt fontload task
 
+**This fontload task has been removed in version 1.0.0**
+
 We have written a task that makes it easy to put your fonts into your app folder. It copies over the relevant font files and also minimises the relevant css files that come with font-face kits from your src folder to your app folder.
 
 1. Put your font-face folder to the src > fonts folder
@@ -8,7 +10,7 @@ We have written a task that makes it easy to put your fonts into your app folder
 
 ## Fontawesome
 
-[Fontawesome](http://fortawesome.github.io/Font-Awesome/) has been removed in version 0.9.1.
+**[Fontawesome](http://fortawesome.github.io/Font-Awesome/) has been removed in version 0.9.1.**
 
 To reinstall it use _Bower_ or insert the below in your head tag:  
 `<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">`
