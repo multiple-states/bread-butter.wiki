@@ -30,7 +30,7 @@ Grunt - http://gruntjs.com/
 
 ### The path template  
 
-We set the source and the destination folder for your _app_ on line 12 in gruntfile.js. By default we use two folders, _src_ and _app_. You can change this to whatever suits. We use these paths throughout the _Grunt_ tasks by calling `<%= config.app %>` or`<%= config.src %>`.  
+We set the source, app and distribution folders for your _app_ on line 12 in gruntfile.js. By default we use three folders, _src_, _app_ and _dist_. You can change this to whatever suits. We use these paths throughout the _Grunt_ tasks by calling `<%= config.app %>`,`<%= config.dist %>` or`<%= config.src %>`.  
 
 ### Grunt  
 Run `grunt` on the command line to run all the development _Grunt_ tasks. This will not minify css or js. 
@@ -38,8 +38,11 @@ Run `grunt` on the command line to run all the development _Grunt_ tasks. This w
 ### Grunt production
 Run `grunt production` on the command line to run all the production _Grunt_ tasks. This will clean out your app folder and minify your css and js. 
 
-### Grunt clean  
-Run `grunt clean` on the command line to clean out your _app_ folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the _src_ folder but only you and the lord above know if that is the case.  
+### Grunt deploy
+When you are ready to deploy your app then run `grunt deploy` and your app will be compiled into the git tracked dist folder which can then be commited to the project and deployed using a deployment tool.
+
+### Grunt clean:app or clean:dist  
+Run `grunt clean` on the command line to clean out your _app_ or _dist_ folder. Be careful with this one. It will be fine if you are using the correct Bread and Butter workflow and only working in the _src_ folder but only you and the lord above know if that is the case.  
 
 ### Grunt watch  
 Run `grunt watch` on the command line when working. This will compile your files automatically as you save them in your _src_ folder. It will not minify css or js.   
