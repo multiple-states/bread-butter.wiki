@@ -39,8 +39,8 @@ If you are are setting up a brand new project follow the steps below.
 `$ git remote set-url origin git://new.url.here`
 1. Push the project to this repository  
 `$ git push -u origin --all`
-1. Install and setup bower - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
 1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
+1. Install and setup bower - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
 
 ## Install instructions for an existing project
 
@@ -51,7 +51,8 @@ If you are coming into a project that has already been setup and are wanting to 
 1. Navigate to the new project folder  
 `$ cd path_to_the_newly_cloned_project_folder`
 1. Add your IP and project location to src/includes/functions.php
+1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
 1. Install Bower dependencies 
 `$ bower install`
-1. Install grunt and the grunt dependencies - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
+
 
