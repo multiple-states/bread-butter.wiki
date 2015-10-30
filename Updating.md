@@ -1,5 +1,7 @@
 #Updating
 
+**We are no longer updating this page. It is too time consuming for the amount of times we are using it.** 
+
 ##Updating from v0.10.1 to v0.11.0
 
 This update involves removing bootstrap from Bread and Butter so if you are doing this on an existing project it is likely to be a large task in your project roadmap. Hence it is not useful to document this here. 
