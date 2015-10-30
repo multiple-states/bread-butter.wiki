@@ -1,3 +1,9 @@
+## The type scale
+
+In order to maintain consistency across our typography we have employed a type scale method of sizing our type elements. These can all be found in the src/less/style.less file.
+
+On line 42 we set a @font-scale variable. Then we set the sizes of all of our type elements by multiplying 1rem by that value.
+
 ## The grunt fontload task
 
 **This fontload task has been removed in version 1.0.0**
