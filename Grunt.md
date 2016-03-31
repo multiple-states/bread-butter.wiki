@@ -16,8 +16,8 @@ Grunt - http://gruntjs.com/
 1. You will have to install _Node.js_, _Node package manager_ and _Grunt_ on your machine if you have not already. Details above.  
 1. Update your Name, Version and Repository in package.json within the root of your project.  
 1. Navigate to the root of your project  
-1. Install _Grunt_: `npm install grunt`  
-1. Install the packages: `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config grunt-newer`  
+1. Install _Grunt_: `npm install grunt` (You made need to run this as admin ie. use `sudo`)  
+1. Install the packages: `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config grunt-newer` (You made need to run this as admin ie. use `sudo`)  
 
 ## Installing Grunt - if you are joining a project
 
