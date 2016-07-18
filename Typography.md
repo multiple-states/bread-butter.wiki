@@ -17,6 +17,3 @@ We have written a task that makes it easy to put your fonts into your app folder
 ## Fontawesome
 
 **[Fontawesome](http://fortawesome.github.io/Font-Awesome/) has been removed in version 0.9.1.**
-
-To reinstall it use _Bower_ or insert the below in your head tag:  
-`<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">`
