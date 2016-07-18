@@ -4,7 +4,7 @@
 [Bower](http://_Bower_.io/) works by fetching and installing packages from all over, taking care of hunting, finding, downloading, and saving the stuff you're looking for. _Bower_ keeps track of these packages in a file called bower.json. 
 
 ## How we use it
-We use it to include our javascript libraries, _jQuery_ and _Modernizer_. You can use it however you like but these are recommended for Bread and Butter.
+We use it to include our javascript libraries ie. _jQuery_.
 
 We have a _Grunt_ task that makes use of the bower-concat plugin. This concatenates the relevant .js files in these libraries to one file called vendor.js held within the src/js folder. We then minify this and place it in the app/js folder and include it just before the closing body tag.
 
