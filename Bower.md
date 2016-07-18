@@ -29,7 +29,7 @@ Then make sure you have installed _Bower_ globally
     `$ bower init`
 1. Answer all the questions that will be asked in the terminal. _Bower_ will then create a _Bower_.json file in you project folder.
 1. Install your packages. Lets start with _jQuery_:  
-    `$ bower install jquery --save-dev`  
+    `$ bower install jquery --save`  
 1. Run grunt  
     `$ grunt`
 
