@@ -4,7 +4,6 @@ Current version: 0.11.0 (beta)
 ## Contents:
 
 1. [Workflow](https://github.com/multiple-states/bread-butter/wiki/workflow)
-  1. [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
   1. [Bower](https://github.com/multiple-states/bread-butter/wiki/bower)
   1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/grunt)
   1. [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
