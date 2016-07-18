@@ -27,7 +27,7 @@ As this template is built with php you need to use [MAMP](http://www.mamp.info/e
 
 If you are are setting up a brand new project follow the steps below. 
 
-1. Download the source as a zip from the project page and copy the contents into you project folder
+1. Download the source as a zip from the [project page](https://github.com/multiple-states/bread-butter) and copy the contents into you project folder
 1. Open Terminal and initialize git for your new project  
 `$ git init`
 1. Set your the site url variable in functions.php to point to your project folder - See [Setting your file paths](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
