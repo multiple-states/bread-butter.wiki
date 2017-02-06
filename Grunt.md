@@ -23,8 +23,7 @@ Grunt - http://gruntjs.com/
 
 1. You will have to install _Node.js_, _Node package manager_ and _Grunt_ on your machine if you have not already. Details above.  
 1. Navigate to the root of your project  
-1. Install _Grunt_: `npm install grunt`  
-1. Install the packages: `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config grunt-newer`  
+1. Install all project dependancies including grunt by running: `npm install`  
 
 ## Using Grunt within your workflow  
 
@@ -72,10 +71,7 @@ This compiles the less files to one css file in the _src_ folder.
 Adds prefixes for various browsers into the css file created by the _less_ task and saves it to either the _src_ folder.  
 
 ### cssmin  
-This minifies the css file created by the _autoprefixer_ task into the _app_ folder. It also minifies and saves to the _app_ folder any fontface stylesheets in the source font folder.  
-
-### pixrem  
-Adds pixel fallbacks for our use of rem units to the style.css file created by either the _cssmin:production_ task or the _autoprefixer_.  
+This minifies the css file created by the _autoprefixer_ task into the _app_ folder. It also minifies and saves to the _app_ folder any fontface stylesheets in the source font folder.   
 
 ### bower_concat  
 This grabs all the listed bower dependencies and adds them to one vendor.js file.  
@@ -85,3 +81,8 @@ Watches the source custom.js file and gives hints on your javascript code.
 
 ### uglify  
 Minifies our source javascript files and saves them to the _app_ folder.  
+
+## Deprecated 
+
+### pixrem  
+Adds pixel fallbacks for our use of rem units to the style.css file created by either the _cssmin:production_ task or the _autoprefixer_. 
