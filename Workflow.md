@@ -21,7 +21,7 @@ So no matter what sort of site you are building follow the simple rule below:
 # Technical workflow information
 
 1. [Bower](https://github.com/multiple-states/bread-butter/wiki/Bower)
-1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/the-grunt-build-setup)
+1. [Grunt](https://github.com/multiple-states/bread-butter/wiki/Grunt)
 1. [Extend](https://github.com/multiple-states/bread-butter/wiki/extend)
 1. [Modules](https://github.com/multiple-states/bread-butter/wiki/modules)
 1. [Setting your file paths - _DEPRECIATED_](https://github.com/multiple-states/bread-butter/wiki/Setting-your-file-paths)
