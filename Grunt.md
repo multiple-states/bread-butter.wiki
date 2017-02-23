@@ -17,7 +17,7 @@ Grunt - http://gruntjs.com/
 1. Update your Name, Version and Repository in package.json within the root of your project.  
 1. Navigate to the root of your project  
 1. Install _Grunt_: `npm install grunt` (You made need to run this as admin ie. use `sudo`)  
-1. Install the packages: `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-pixrem grunt-bower-concat load-grunt-config grunt-newer` (You made need to run this as admin ie. use `sudo`)  
+1. Install the packages: `npm install grunt-contrib-copy grunt-contrib-uglify grunt-contrib-jshint grunt-contrib-less grunt-contrib-cssmin grunt-contrib-watch grunt-autoprefixer grunt-contrib-clean grunt-bower-concat load-grunt-config grunt-newer` (You made need to run this as admin ie. use `sudo`)  
 
 ## Installing Grunt - if you are joining a project
 
@@ -84,5 +84,5 @@ Minifies our source javascript files and saves them to the _app_ folder.
 
 ## Deprecated 
 
-### pixrem  
+### pixrem (< 1.0.3)
 Adds pixel fallbacks for our use of rem units to the style.css file created by either the _cssmin:production_ task or the _autoprefixer_. 
