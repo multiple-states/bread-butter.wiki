@@ -31,7 +31,7 @@ If you are are setting up a brand new project follow the steps below.
 1. Open Terminal and initialize git for your new project  
 `$ git init`   
 1. Install grunt and the grunt dependencies `npm install` - See [Grunt](https://github.com/willmcl/bread-butter/wiki/grunt)
-1. Install and setup bower `bower install` - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
+1. Install and setup bower `bower init` - See [Bower](https://github.com/willmcl/bread-butter/wiki/bower)
 1. Commit the new project  
 `$ git add -A`  
 `$ git commit -m"Initial commit. Project set-up."` 
